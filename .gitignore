@@ -1,0 +1,28 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Environment / secrets
+.env
+.env.*
+
+# Data files (large, not for version control)
+data/raw/
+data/interim/
+data/processed/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# uv
+.python-version
+
+# OS
+.DS_Store
+EOF
